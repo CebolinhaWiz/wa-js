@@ -42,6 +42,7 @@ export { reject } from './reject';
 export { removeIcon } from './removeIcon';
 export { removeParticipants } from './removeParticipants';
 export { revokeInviteCode } from './revokeInviteCode';
+export { sendHistory } from './sendHistory';
 export { setDescription } from './setDescription';
 export { setIcon } from './setIcon';
 export { GroupProperty, setProperty } from './setProperty';
