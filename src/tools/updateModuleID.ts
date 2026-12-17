@@ -263,6 +263,12 @@ async function start() {
     // getVoipStackInterface, which every version exposes.
     // TODO: remove when versions older than 2.3000.1045798079 are no longer available in wa-version/html
     'functions.getCachedVoipStackInterface',
+    // Group history new-member support (surface enum, restriction helper and
+    // send action) only ships in newer WhatsApp builds; on older versions
+    // WPP.group.sendHistory reports `group_history_not_available`.
+    'enums.GroupHistoryNewMemberSurface',
+    'functions.isPostJoinHistoryRestrictedWid',
+    'functions.sendGroupHistoryToNewMember',
   ];
 
   for (const moduleName of Object.keys(result)) {
